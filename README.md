@@ -20,7 +20,7 @@ As I was putting together my maker portfolio for college apps I realized that ha
 I was facing could've been solved by just turning this website into a local application. So I did that,
 now you just download the latest .exe and the world's your oyster. 
 
-DCIJudge.com Local Edition.exe
+[**Download DCIJudge.com Local Edition**](https://github.com/AidenJohnston/Project_Vanguard/releases/download/Local/DCIJudge.com.Local.Edition.exe)
 
 Just an FYI, dcijudge.com no longer is connected to any computing power/server, I hated the idea
 of opening a port on my own network so the only way now is to click 2 buttons to get there yourself.

@@ -1,0 +1,9 @@
+yt-dlp
+pydub
+librosa
+numpy
+pandas
+scikit-learn
+tensorflow
+joblib
+soundfile

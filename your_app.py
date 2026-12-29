@@ -13,6 +13,8 @@ import joblib
 import time
 import json
 
+from desktop_resources import MODEL_RESOURCE, RESOURCE_ROOT, SCALER_RESOURCE
+
 # configuring logging to try to write to a file and the terminal, but it doesn't work, that's why there's a terminal when you click on the exe
 log_file = os.path.join(os.path.dirname(__file__), 'dci_judge.log')
 
@@ -34,8 +36,8 @@ BASE_DIR   = SCRIPT_DIR
 UPLOAD_FOLDER  = os.path.join(BASE_DIR, 'uploads')
 CHUNK_FOLDER   = os.path.join(BASE_DIR, 'chunks')
 FEATURE_FOLDER = os.path.join(BASE_DIR, 'features')
-MODEL_PATH  = os.path.join(BASE_DIR, 'model', 'model.keras')
-SCALER_PATH = os.path.join(BASE_DIR, 'scaler', 'scaler.pk1')
+MODEL_PATH = RESOURCE_ROOT / MODEL_RESOURCE
+SCALER_PATH = RESOURCE_ROOT / SCALER_RESOURCE
 
 # Ensure directories exist (again, useless after .exe but whatever)
 for folder in [UPLOAD_FOLDER, CHUNK_FOLDER, FEATURE_FOLDER]:
